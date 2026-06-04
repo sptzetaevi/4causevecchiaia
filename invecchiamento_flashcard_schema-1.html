@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perché le persone invecchiano</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #263238;
+      color: white;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 8px 0 0; font-size: 1.1rem; }
+    main { max-width: 1100px; margin: auto; padding: 24px 16px 50px; }
+    section {
+      background: white;
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h2 {
+      margin-top: 0;
+      color: #263238;
+      border-left: 8px solid #78909c;
+      padding-left: 12px;
+    }
+    .paragrafo {
+      font-size: 1.15rem;
+      margin-bottom: 16px;
+    }
+    .keyword {
+      font-weight: bold;
+      background: #fff3cd;
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      min-height: 190px;
+      perspective: 1000px;
+      cursor: pointer;
+    }
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+    .card.flipped .card-inner { transform: rotateY(180deg); }
+    .front, .back {
+      position: absolute;
+      width: 100%;
+      min-height: 190px;
+      backface-visibility: hidden;
+      border-radius: 16px;
+      padding: 18px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 3px 9px rgba(0,0,0,0.12);
+    }
+    .front {
+      background: #e3f2fd;
+      font-size: 1.35rem;
+      font-weight: bold;
+      color: #0d47a1;
+    }
+    .back {
+      background: #f1f8e9;
+      transform: rotateY(180deg);
+      font-size: 1.05rem;
+    }
+    .istruzione {
+      font-style: italic;
+      color: #555;
+      margin-top: -8px;
+    }
+    .schema {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      text-align: center;
+    }
+    .centro {
+      background: #37474f;
+      color: white;
+      padding: 18px;
+      border-radius: 18px;
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+    .rami {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .ramo {
+      border: 3px solid #b0bec5;
+      border-radius: 18px;
+      padding: 18px;
+      background: #fafafa;
+    }
+    .ramo h3 {
+      margin-top: 0;
+      color: #263238;
+    }
+    .freccia {
+      font-size: 2rem;
+      color: #607d8b;
+      margin: 4px 0;
+    }
+    .conclusione {
+      background: #fff8e1;
+      border-radius: 16px;
+      padding: 18px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    @media print {
+      body { background: white; }
+      section { box-shadow: none; border: 1px solid #ddd; page-break-inside: avoid; }
+      .card { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Perché le persone invecchiano?</h1>
+    <p>Testo semplificato, flashcard e schema</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Testo semplificato</h2>
+      <p class="paragrafo">Le persone <span class="keyword">invecchiano</span>. Oggi non sappiamo con certezza qual è il motivo preciso. Probabilmente i motivi sono più di uno. Possiamo ricordarne <span class="keyword">quattro</span>.</p>
+
+      <p class="paragrafo">Il primo motivo riguarda il <span class="keyword">DNA</span>. Il DNA contiene le informazioni del nostro corpo. Con il tempo può rovinarsi, anche a causa della <span class="keyword">luce del sole</span>. La luce solare può creare piccoli errori nel DNA. Questi errori, con il tempo, si copiano. Per questo il corpo cambia e diventa meno “perfetto” rispetto all’inizio.</p>
+
+      <p class="paragrafo">Il secondo motivo riguarda i <span class="keyword">telomeri</span>. I telomeri sono le parti finali dei <span class="keyword">cromosomi</span>. I cromosomi contengono il materiale genetico delle cellule. Con il tempo i telomeri si accorciano. Quando diventano troppo corti, la cellula fa più fatica a copiarsi e a funzionare bene.</p>
+
+      <p class="paragrafo">Il terzo motivo riguarda i <span class="keyword">radicali liberi</span>. I radicali liberi sono come rifiuti prodotti dal nostro metabolismo. Quando il corpo trasforma il cibo in energia, produce anche degli scarti. Se questi scarti diventano troppi, possono danneggiare le cellule. È come se il corpo si riempisse di “immondizia” e diventasse più fragile.</p>
+
+      <p class="paragrafo">Il quarto motivo riguarda le <span class="keyword">cellule staminali</span>. Le cellule staminali sono cellule speciali, perché possono trasformarsi in diversi tipi di cellule: cellule dell’occhio, del fegato, del cervello e così via. Quando siamo giovani ne abbiamo di più. Con il tempo diminuiscono e funzionano meno. Per questo il corpo fa più fatica a ripararsi.</p>
+
+      <p class="paragrafo">Quindi invecchiamo perché il corpo, poco alla volta, <span class="keyword">si rovina</span>, <span class="keyword">si ripara meno bene</span> e <span class="keyword">funziona con più difficoltà</span>.</p>
+    </section>
+
+    <section>
+      <h2>Flashcard</h2>
+      <p class="istruzione">Clicca su una carta per girarla.</p>
+      <div class="cards">
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Che cos’è il DNA?</div>
+            <div class="back">Il DNA contiene le informazioni del nostro corpo. Con il tempo può rovinarsi e creare errori.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Che cosa può rovinare il DNA?</div>
+            <div class="back">Anche la luce del sole può rovinare il DNA e creare piccoli errori.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Che cosa sono i telomeri?</div>
+            <div class="back">Sono le parti finali dei cromosomi. Con il tempo si accorciano.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Cosa succede se i telomeri sono troppo corti?</div>
+            <div class="back">La cellula fa più fatica a copiarsi e a funzionare bene.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Che cosa sono i radicali liberi?</div>
+            <div class="back">Sono come rifiuti prodotti dal metabolismo, quando il corpo trasforma il cibo in energia.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Perché i radicali liberi fanno male?</div>
+            <div class="back">Se diventano troppi, possono danneggiare le cellule e rendere il corpo più fragile.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Che cosa sono le cellule staminali?</div>
+            <div class="back">Sono cellule speciali che possono trasformarsi in diversi tipi di cellule del corpo.</div>
+          </div>
+        </div>
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-inner">
+            <div class="front">Perché le cellule staminali sono importanti?</div>
+            <div class="back">Aiutano il corpo a ripararsi. Con il tempo diminuiscono e funzionano meno.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Schema grafico</h2>
+      <div class="schema">
+        <div class="centro">INVECCHIAMENTO</div>
+        <div class="freccia">↓</div>
+        <div class="rami">
+          <div class="ramo">
+            <h3>1. DNA</h3>
+            <p>Il DNA si rovina.</p>
+            <p>Si creano errori.</p>
+            <p>Gli errori si copiano.</p>
+          </div>
+          <div class="ramo">
+            <h3>2. Telomeri</h3>
+            <p>Sono le parti finali dei cromosomi.</p>
+            <p>Con il tempo si accorciano.</p>
+            <p>La cellula si copia peggio.</p>
+          </div>
+          <div class="ramo">
+            <h3>3. Radicali liberi</h3>
+            <p>Sono rifiuti del metabolismo.</p>
+            <p>Si accumulano nel corpo.</p>
+            <p>Danneggiano le cellule.</p>
+          </div>
+          <div class="ramo">
+            <h3>4. Cellule staminali</h3>
+            <p>Possono diventare molte cellule diverse.</p>
+            <p>Con il tempo diminuiscono.</p>
+            <p>Il corpo si ripara meno.</p>
+          </div>
+        </div>
+        <div class="freccia">↓</div>
+        <div class="conclusione">Il corpo si rovina, si ripara meno bene e funziona con più difficoltà.</div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelectorAll('.card').forEach(card => {
+      card.setAttribute('tabindex', '0');
+      card.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          this.classList.toggle('flipped');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
